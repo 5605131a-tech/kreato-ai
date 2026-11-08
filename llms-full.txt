@@ -73,6 +73,16 @@ Monthly billing (no annual contract), PLN net per month: Lite 279, Starter 379, 
 - https://kreato.tech/blog-raport-n8n.html — Automatyczny raport biznesowy w n8n
 - https://kreato.tech/blog-telegram-jako-centrum-powiadomien.html — Telegram jako centrum powiadomień firmy
 - https://kreato.tech/blog-opinie-google-sms-bot.html — Collecting Google reviews by SMS: customer rates the visit 1-5, every customer is invited to review on Google (no review gating), owner gets an alert on a low rating (pilot; Start 99 / Plus 149 PLN net/month, SMS included up to the limit)
+- https://kreato.tech/blog-urlop-wlasciciela-kto-odbiera-telefon.html — Urlop właściciela małej firmy: kto odbiera telefon, gdy Ciebie nie ma?
+- https://kreato.tech/blog-szybka-odpowiedz-na-zapytanie-klienta.html — Pierwsze minuty po zapytaniu klienta: jak odpowiadać szybko, gdy nie masz czasu
+- https://kreato.tech/blog-faq-na-stronie-firmy-jak-zebrac-pytania.html — FAQ na stronie firmy: skąd wziąć pytania, na które klienci naprawdę czekają
+- https://kreato.tech/blog-faktura-po-terminie-jak-przypomniec-bez-psucia-relacji.html — Faktura po terminie: jak przypomnieć o płatności i nie zepsuć relacji z klientem
+- https://kreato.tech/blog-reklama-facebook-lokalna-firma-7-bledow.html — Reklama na Facebooku dla lokalnej firmy: 7 błędów, które zjadają budżet
+- https://kreato.tech/blog-puste-terminy-odwolane-wizyty-5-sposobow.html — Puste terminy i odwołane wizyty: 5 sposobów, żeby kalendarz się nie sypał
+- https://kreato.tech/blog-co-klient-sprawdza-przed-telefonem-do-firmy.html — Zanim klient zadzwoni: 5 rzeczy, które sprawdza o Twojej firmie
+- https://kreato.tech/blog-jak-odpowiedziec-na-negatywna-opinie-w-google.html — Negatywna opinia w Google: jak odpowiedzieć spokojnie i bez szkody dla firmy
+- https://kreato.tech/blog-chatbot-na-stronie-firmy-co-obsluzy-co-przekaze.html — Chatbot na stronie firmy: co obsłuży sam, a co powinien przekazać człowiekowi
+- https://kreato.tech/blog-grudzien-w-malej-firmie-nie-strac-telefonow-i-zamowien.html — Listopad i grudzień w małej firmie: jak nie stracić telefonów i zapytań w gorącym okresie
 
 ## Pages
 - https://kreato.tech/ — Main page
