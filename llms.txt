@@ -91,6 +91,8 @@ Monthly billing (no annual contract), PLN net per month: Lite 279, Starter 379, 
 - https://kreato.tech/blog-jak-odpowiedziec-na-negatywna-opinie-w-google.html — Negatywna opinia w Google: jak odpowiedzieć spokojnie i bez szkody dla firmy
 - https://kreato.tech/blog-chatbot-na-stronie-firmy-co-obsluzy-co-przekaze.html — Chatbot na stronie firmy: co obsłuży sam, a co powinien przekazać człowiekowi
 - https://kreato.tech/blog-grudzien-w-malej-firmie-nie-strac-telefonow-i-zamowien.html — Listopad i grudzień w małej firmie: jak nie stracić telefonów i zapytań w gorącym okresie
+- https://kreato.tech/blog-jak-sprawdzic-czy-bot-nie-wymysla.html — Jak sprawdzić, czy bot nie wymyśla: lista dla właściciela
+- https://kreato.tech/blog-12-pytan-do-dostawcy-botow.html — 12 pytań do dostawcy botów, zanim cokolwiek kupisz
 
 ## Pages
 - https://kreato.tech/ — Main page

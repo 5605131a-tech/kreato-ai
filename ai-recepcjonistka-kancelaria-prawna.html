@@ -113,6 +113,8 @@ footer{padding:32px 24px;text-align:center;border-top:1px solid var(--border);fo
 footer a{color:var(--text3);text-decoration:none;margin:0 10px}
 footer a:hover{color:var(--text2)}
 
+.lf-inp{width:100%;padding:13px 14px;border-radius:var(--r-sm);border:1px solid var(--border-a);background:var(--bg);color:var(--text);font:inherit;font-size:16px}
+
 /* Schema breadcrumb */
 .breadcrumb{font-size:12px;color:var(--text3);padding:12px 24px;max-width:1120px;margin:0 auto}
 .breadcrumb a{color:var(--text3);text-decoration:none}
@@ -137,7 +139,7 @@ footer a:hover{color:var(--text2)}
    "@type": "Offer",
    "price": "249",
    "priceCurrency": "PLN",
-   "description": "od 249 zł netto miesięcznie (plan roczny), 7 dni próby za 0 zł"
+   "description": "249 zł netto miesięcznie przy umowie rocznej (12 mies.) lub 279 zł przy rozliczeniu miesięcznym; 7 dni próby za 0 zł"
   }
  },
  {
@@ -173,7 +175,7 @@ footer a:hover{color:var(--text2)}
     "name": "Czy Karolina wpisuje terminy do mojego kalendarza?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Tak. Umawia, przekłada i odwołuje terminy w Google Calendar, a klient dostaje SMS z potwierdzeniem. Jeśli pracujesz na innym systemie (np. kalendarz kancelaryjny), sprawdzamy możliwość połączenia przed pilotażem — nie obiecujemy integracji, której wcześniej nie zweryfikowaliśmy."
+     "text": "Tak. Umawia terminy w Google Calendar, a klient dostaje SMS z potwierdzeniem. Prośbę o przełożenie lub odwołanie terminu Karolina przekazuje Tobie. Jeśli pracujesz na innym systemie (np. kalendarz kancelaryjny), sprawdzamy możliwość połączenia przed pilotażem — nie obiecujemy integracji, której wcześniej nie zweryfikowaliśmy."
     }
    },
    {
@@ -189,7 +191,7 @@ footer a:hover{color:var(--text2)}
     "name": "Ile kosztuje AI recepcjonistka?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Pakiety zaczynają się od 249 zł netto miesięcznie (plan roczny), przy płatności miesięcznej od 279 zł netto. Pierwsze 7 dni to próba za 0 zł (bez karty, 100 minut rozmów). Konfiguracja (normalnie 599 zł netto) dla pierwszych 10 firm kosztuje 0 zł. Bez długiej umowy, rezygnacja z miesięcznym wyprzedzeniem."
+     "text": "Pakiet Lite (300 minut) kosztuje 279 zł netto miesięcznie bez umowy rocznej albo 249 zł netto miesięcznie przy umowie na 12 miesięcy, czyli o 360 zł mniej w skali roku. Pierwsze 7 dni to próba za 0 zł (bez karty, do 100 minut rozmów). Konfiguracja (normalnie w pakiecie Lite 299 zł netto) dla pierwszych 10 firm kosztuje 0 zł w zamian za opinię po 30 dniach i zgodę na podanie nazwy firmy. Przy rozliczeniu miesięcznym rezygnujesz z miesięcznym wyprzedzeniem."
     }
    },
    {
@@ -254,7 +256,7 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
       <li><a href="diagnosta.html">Diagnoza AI</a></li>
           <li><a href="blog.html">Blog</a></li>
     </ul>
-    <a href="diagnosta.html" class="btn btn-primary" style="font-size:13px;padding:9px 18px">Bezpłatna diagnoza →</a>
+    <a href="tel:+48459567844" class="btn btn-primary" style="font-size:13px;padding:9px 18px">📞 Zadzwoń</a>
   </div>
 </nav>
 <div class="breadcrumb">
@@ -269,11 +271,11 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
   <p>Klient z pilną sprawą nie poczeka do rana. Karolina odbiera telefon, zapisuje, kto dzwoni i czego dotyczy sprawa, i umawia konsultację. Nie doradza prawnie. Robi to, co robi dobra recepcja.</p>
   <div class="hero-btns">
     <a href="tel:+48459567844" class="btn btn-primary">📞 Zadzwoń do Karoliny: +48 459 567 844</a>
-    <a href="index.html#pricing" class="btn btn-outline">7 dni za 0 zł →</a>
+    <a href="#zapytaj" class="btn btn-outline">7 dni za 0 zł — napisz →</a>
   </div>
   <div class="hero-stats">
     <div class="hs"><strong>24/7</strong><span>odbiera telefony</span></div>
-    <div class="hs"><strong>249 zł</strong><span>netto od miesiąca</span></div>
+    <div class="hs"><strong>od 249 zł</strong><span>netto/mies. w umowie rocznej<br>279 zł bez niej</span></div>
     <div class="hs"><strong>7 dni</strong><span>próby za 0 zł, bez karty</span></div>
     <div class="hs"><strong>2–3 dni</strong><span>do pilotażu</span></div>
   </div>
@@ -297,7 +299,7 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
     <div class="badge"><div class="badge-dot"></div>Co robi Karolina</div>
     <h2>Recepcja na telefon, <span class="grad-text">bez urlopów i L4</span></h2>
     <div class="agents-grid">
-      <div class="agent-card"><div class="ac-icon">🎙️</div><h3>Odbiera i umawia konsultacje</h3><ul class="ac-points"><li>Odbiera każdy telefon, także poza godzinami pracy</li><li>Umawia, przekłada i odwołuje konsultacje w Google Calendar</li><li>Wysyła SMS z potwierdzeniem terminu</li><li>Podaje stawkę za konsultację, jeśli ją wpiszesz do bazy wiedzy</li></ul></div>
+      <div class="agent-card"><div class="ac-icon">🎙️</div><h3>Odbiera i umawia konsultacje</h3><ul class="ac-points"><li>Odbiera każdy telefon, także poza godzinami pracy</li><li>Umawia konsultacje w Google Calendar</li><li>Gdy klient chce przełożyć lub odwołać konsultację, zbiera kontakt i przekazuje prośbę Tobie</li><li>Wysyła SMS z potwierdzeniem terminu</li><li>Podaje stawkę za konsultację, jeśli ją wpiszesz do bazy wiedzy</li></ul></div>
       <div class="agent-card"><div class="ac-icon">🗒️</div><h3>Zbiera dane wstępne</h3><ul class="ac-points"><li>Imię, telefon i temat sprawy (np. rodzinna, spadkowa, gospodarcza)</li><li>Pilność: czy jest termin, który „ucieka”</li><li>Nie dopytuje o szczegóły sprawy i nie ocenia jej</li><li>Wszystko trafia do Ciebie w jednym, uporządkowanym zgłoszeniu</li></ul></div>
       <div class="agent-card"><div class="ac-icon">📲</div><h3>Informuje Ciebie</h3><ul class="ac-points"><li>Zgłoszenie z każdej rozmowy na Telegramie</li><li>Pilne sprawy oznaczone do oddzwonienia w pierwszej kolejności</li><li>Nie udziela porad prawnych i nie obiecuje wyniku sprawy</li><li>Wiesz, kto czeka na kontakt, zanim wyjdziesz z sali</li></ul></div>
     </div>
@@ -316,6 +318,7 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
       <p><strong style="color:var(--text)">Karolina:</strong> Środa, godzina 15:30 jest wolna. Poproszę imię, nazwisko i numer telefonu, potwierdzę termin SMS-em.</p>
       <p style="font-size:12px;color:var(--text3);margin-top:12px">To scenariusz demonstracyjny. Możesz sprawdzić Karolinę sam, dzwoniąc pod numer +48 459 567 844.</p>
     </div>
+    <div style="text-align:center;margin-top:28px"><a href="tel:+48459567844" class="btn btn-primary">📞 Zadzwoń i umów się na próbę jak klient</a></div>
   </div>
 </section>
 
@@ -324,9 +327,10 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
     <div class="badge"><div class="badge-dot"></div>Szybka kalkulacja</div>
     <h2>Ile warte jest <span class="grad-text">jedno nieodebrane połączenie</span></h2>
     <div style="margin-top:32px;background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px 32px;line-height:1.75;color:var(--text2);font-size:15px">
-      <p>Przykład do policzenia na własnych liczbach (to ilustracja, a nie dane klientów): jeśli nie odbierasz <strong style="color:var(--text)">6 telefonów tygodniowo</strong>, to w miesiącu jest to około 25 rozmów. Gdyby tylko co czwarta z nich zakończyła się zleceniem lub wizytą o wartości <strong style="color:var(--text)">250 zł</strong>, to daje to <strong style="color:var(--text)">około 1 250 zł</strong> miesięcznie. Pakiet Karoliny zaczyna się od <strong style="color:var(--text)">249 zł netto</strong>. Pamiętaj, że to ilustracja arytmetyki, a nie wynik czy obietnica.</p>
+      <p>Przykład do policzenia na własnych liczbach (to ilustracja, a nie dane klientów): jeśli nie odbierasz <strong style="color:var(--text)">6 telefonów tygodniowo</strong>, to w miesiącu jest to około 25 rozmów. Gdyby tylko co czwarta z nich zakończyła się zleceniem lub wizytą o wartości <strong style="color:var(--text)">250 zł</strong>, to daje to <strong style="color:var(--text)">około 1 250 zł</strong> miesięcznie. Pakiet Lite kosztuje <strong style="color:var(--text)">249 zł netto miesięcznie przy umowie rocznej</strong> albo 279 zł przy rozliczeniu miesięcznym. Pamiętaj, że to ilustracja arytmetyki, a nie wynik czy obietnica.</p>
       <p style="margin-top:12px">Wstaw własne liczby: ile telefonów nie odbierasz, jaka jest średnia wartość zlecenia i ile osób faktycznie się umawia. Na tej podstawie ocenisz, czy pilotaż ma sens. Dlatego pierwsze 7 dni jest bezpłatne.</p>
     </div>
+    <div style="text-align:center;margin-top:28px"><a href="tel:+48459567844" class="btn btn-primary">📞 Posłuchaj Karoliny: +48 459 567 844</a></div>
   </div>
 </section>
 
@@ -374,7 +378,7 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
           Czy Karolina wpisuje terminy do mojego kalendarza?
           <span style="color:var(--purple);font-size:20px">+</span>
         </summary>
-        <p style="margin-top:12px;color:var(--text2);font-size:14px;line-height:1.6">Tak. Umawia, przekłada i odwołuje terminy w Google Calendar, a klient dostaje SMS z potwierdzeniem. Jeśli pracujesz na innym systemie (np. kalendarz kancelaryjny), sprawdzamy możliwość połączenia przed pilotażem — nie obiecujemy integracji, której wcześniej nie zweryfikowaliśmy.</p>
+        <p style="margin-top:12px;color:var(--text2);font-size:14px;line-height:1.6">Tak. Umawia terminy w Google Calendar, a klient dostaje SMS z potwierdzeniem. Prośbę o przełożenie lub odwołanie terminu Karolina przekazuje Tobie. Jeśli pracujesz na innym systemie (np. kalendarz kancelaryjny), sprawdzamy możliwość połączenia przed pilotażem — nie obiecujemy integracji, której wcześniej nie zweryfikowaliśmy.</p>
       </details>
       <details style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px 24px;cursor:pointer">
         <summary style="font-size:16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center">
@@ -388,7 +392,7 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
           Ile kosztuje AI recepcjonistka?
           <span style="color:var(--purple);font-size:20px">+</span>
         </summary>
-        <p style="margin-top:12px;color:var(--text2);font-size:14px;line-height:1.6">Pakiety zaczynają się od 249 zł netto miesięcznie (plan roczny), przy płatności miesięcznej od 279 zł netto. Pierwsze 7 dni to próba za 0 zł (bez karty, 100 minut rozmów). Konfiguracja (normalnie 599 zł netto) dla pierwszych 10 firm kosztuje 0 zł. Bez długiej umowy, rezygnacja z miesięcznym wyprzedzeniem.</p>
+        <p style="margin-top:12px;color:var(--text2);font-size:14px;line-height:1.6">Pakiet Lite (300 minut) kosztuje 279 zł netto miesięcznie bez umowy rocznej albo 249 zł netto miesięcznie przy umowie na 12 miesięcy, czyli o 360 zł mniej w skali roku. Pierwsze 7 dni to próba za 0 zł (bez karty, do 100 minut rozmów). Konfiguracja (normalnie w pakiecie Lite 299 zł netto) dla pierwszych 10 firm kosztuje 0 zł w zamian za opinię po 30 dniach i zgodę na podanie nazwy firmy. Przy rozliczeniu miesięcznym rezygnujesz z miesięcznym wyprzedzeniem.</p>
       </details>
       <details style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px 24px;cursor:pointer">
         <summary style="font-size:16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center">
@@ -415,12 +419,22 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
     <div class="cta-box">
       <div class="badge" style="margin-bottom:24px"><div class="badge-dot"></div>7 dni za 0 zł</div>
       <h2>Sprawdź Karolinę <span class="grad-text">u siebie</span></h2>
-      <p>Bez karty i bez zobowiązań. 100 minut rozmów w pakiecie próbnym, potem od 249 zł netto miesięcznie.</p>
+      <p>Bez karty i bez zobowiązań. 100 minut rozmów w pakiecie próbnym, potem od 249 zł netto miesięcznie przy umowie rocznej albo 279 zł bez niej.</p>
       <div class="cta-btns">
         <a href="tel:+48459567844" class="btn btn-primary" style="font-size:16px;padding:16px 32px">📞 Zadzwoń: +48 459 567 844</a>
         <a href="mailto:biuro@kreato.tech" class="btn btn-outline">✉️ biuro@kreato.tech</a>
       </div>
-      <p style="font-size:12px;color:var(--text3);margin-top:16px">Ceny netto · Bez długiej umowy · Rachunek za usługę · RODO</p>
+      <p style="font-size:12px;color:var(--text3);margin-top:16px">Ceny netto · Rozliczenie miesięczne bez długiej umowy · Rachunek za usługę · RODO</p>
+      <div id="zapytaj" style="scroll-margin-top:80px;margin-top:28px;padding-top:24px;border-top:1px solid var(--border)">
+        <p style="margin-bottom:14px">Wolisz napisać? Zostaw e-mail, a odpiszemy z informacją, jak zacząć próbę.</p>
+        <form id="lead-form" style="display:flex;flex-direction:column;gap:10px;max-width:420px;margin:0 auto">
+          <input name="company" type="text" placeholder="Nazwa kancelarii (opcjonalnie)" autocomplete="organization" aria-label="Nazwa kancelarii" class="lf-inp">
+          <input name="email" type="email" required placeholder="twoj@email.pl" autocomplete="email" aria-label="E-mail" class="lf-inp">
+          <button type="submit" class="btn btn-primary" style="justify-content:center">Wyślij zapytanie →</button>
+        </form>
+        <p id="lf-msg" role="status" style="display:none;margin:14px auto 0"></p>
+        <p style="font-size:11px;color:var(--text3);margin:12px auto 0">Wysyłając e-mail zgadzasz się na odpowiedź na zapytanie. <a href="polityka-prywatnosci.html" style="color:var(--purple)">Polityka prywatności</a></p>
+      </div>
     </div>
   </div>
 </section>
@@ -438,5 +452,29 @@ var g=document.createElement('script');g.async=true;g.src='https://www.googletag
   <div style="margin-top:8px">ul. Prądzyńskiego 23, 63-000 Środa Wielkopolska · <a href="tel:+48459567844">+48 459 567 844</a> · <a href="mailto:biuro@kreato.tech">biuro@kreato.tech</a> · <a href="https://www.facebook.com/profile.php?id=1200840176454986" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/kreato_ai_tech/" target="_blank" rel="noopener">Instagram</a></div>
 </footer>
 
+<script>
+(function(){
+var f=document.getElementById('lead-form'),m=document.getElementById('lf-msg');
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var b=f.querySelector('button');b.disabled=true;m.style.display='none';
+  var email=f.email.value.trim(),company=f.company.value.trim(),q=new URLSearchParams(location.search),a={};
+  try{a=JSON.parse(localStorage.getItem('kr_attr')||'{}')}catch(x){}
+  var id='lead_'+Date.now()+'_'+Math.random().toString(36).slice(2,8);
+  var msg='Zapytanie o próbę 7 dni — strona: kancelaria prawna';
+  var p={token:'krt_ord_760d972e7c7a79b2',event_id:id,source:'kancelaria',email:email,company:company,message:msg,landing_url:a.landing_url||location.href};
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){p[k]=q.get(k)||a[k]||''});
+  function ok(r){if(!r.ok)throw new Error(r.status);return true}
+  var n8n=fetch('https://178.105.194.238.sslip.io/webhook/kreato-lead-intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)}).then(ok);
+  var mail=fetch('https://formsubmit.co/ajax/biuro.stalsystem.pl@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'KREATO zapytanie — kancelaria prawna',source:'kancelaria',email:email,company:company,message:msg,_template:'table'})}).then(ok);
+  Promise.allSettled([n8n,mail]).then(function(res){
+    var sent=res.some(function(r){return r.status==='fulfilled'});
+    m.style.display='block';
+    if(sent){f.style.display='none';m.textContent='✓ Dziękujemy! Odpiszemy na Twój e-mail.';if(window.fbq)fbq('track','Lead',{},{eventID:id});}
+    else{b.disabled=false;m.textContent='Nie udało się wysłać. Napisz na biuro@kreato.tech albo zadzwoń: +48 459 567 844.';}
+  });
+});
+})();
+</script>
 </body>
 </html>

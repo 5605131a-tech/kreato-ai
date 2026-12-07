@@ -83,6 +83,8 @@ Monthly billing (no annual contract), PLN net per month: Lite 279, Starter 379, 
 - https://kreato.tech/blog-jak-odpowiedziec-na-negatywna-opinie-w-google.html — Negatywna opinia w Google: jak odpowiedzieć spokojnie i bez szkody dla firmy
 - https://kreato.tech/blog-chatbot-na-stronie-firmy-co-obsluzy-co-przekaze.html — Chatbot na stronie firmy: co obsłuży sam, a co powinien przekazać człowiekowi
 - https://kreato.tech/blog-grudzien-w-malej-firmie-nie-strac-telefonow-i-zamowien.html — Listopad i grudzień w małej firmie: jak nie stracić telefonów i zapytań w gorącym okresie
+- https://kreato.tech/blog-jak-sprawdzic-czy-bot-nie-wymysla.html — Jak sprawdzić, czy bot nie wymyśla: lista dla właściciela
+- https://kreato.tech/blog-12-pytan-do-dostawcy-botow.html — 12 pytań do dostawcy botów, zanim cokolwiek kupisz
 
 ## Pages
 - https://kreato.tech/ — Main page
@@ -135,7 +137,7 @@ Tak — Karolina odbiera połączenia przychodzące 24/7, przez 365 dni w roku, 
 W standardowej ofercie Karolina sama nie dzwoni do klientów: odbiera połączenia przychodzące (połączenia wychodzące — patrz pytanie 31). SMS-y (np. potwierdzenia wizyty) wysyła tylko osobom, które się z Twoją firmą skontaktowały, zgodnie z przepisami RODO.
 
 ### 4. Czy Karolina może wysyłać SMS-y? Jak to działa z RODO?
-Tak — Karolina może wysyłać SMS-y (potwierdzenia wizyt, przypomnienia, linki do formularzy), ale tylko klientom, którzy wyrazili na to zgodę zgodnie z RODO.
+Tak — Karolina może wysyłać SMS-y (potwierdzenia wizyt, linki do formularzy), ale tylko klientom, którzy wyrazili na to zgodę zgodnie z RODO.
 W praktyce wygląda to tak:
 • Klient zostawia numer telefonu i zaznacza zgodę (formularz na stronie, rozmowa z Karoliną)
 • Karolina wysyła SMS tylko do osób ze zgodą — w godzinach 9:00–18:00
@@ -148,8 +150,8 @@ Nie — AI przejmuje powtarzalne czynności: odbieranie telefonów, odpowiadanie
 
 ### 6. Ile kosztuje wdrożenie AI?
 0 zł — 7 dni próby i konfiguracja dla pierwszych 10 firm
- Normalnie konfiguracja kosztuje 599 zł netto: konfigurujemy asystenta pod Twoją firmę, nagrywamy głos, piszemy skrypty, łączymy z numerem telefonu. Zajmuje to 2–3 dni i jest to praca, którą robimy raz. Dla pierwszych 10 firm płacisz za to 0 zł w zamian za krótką opinię po 30 dniach.
- od 249 zł/mies. — abonament
+ Normalnie konfiguracja kosztuje 599 zł netto (w pakiecie Lite 299 zł): konfigurujemy asystenta pod Twoją firmę, nagrywamy głos, piszemy skrypty, łączymy z numerem telefonu. Zajmuje to 2–3 dni i jest to praca, którą robimy raz. Dla pierwszych 10 firm płacisz za to 0 zł w zamian za krótką opinię po 30 dniach.
+ od 249 zł/mies. netto w planie rocznym (279 zł miesięcznie) — abonament
  To miesięczny koszt utrzymania: hosting, minuty rozmów, aktualizacje AI, wsparcie techniczne. Od pakietu Starter (349 zł) w cenie dedykowany numer telefonu +48 tylko dla Twojej firmy (nie współdzielony z nikim). Bot działa 24/7 — tyle właśnie kosztuje jego utrzymanie każdego miesiąca.
  7 dni próby za 0 zł — jak to działa?
  Zanim zapłacisz cokolwiek, sprawdzasz Karolinę na własnych danych:
@@ -157,7 +159,7 @@ Nie — AI przejmuje powtarzalne czynności: odbieranie telefonów, odpowiadanie
  7 dni lub 100 minut rozmów — co nastąpi wcześniej. To zwykle kilkadziesiąt rozmów, wystarczy, żeby sprawdzić, jak Karolina radzi sobie z Twoimi klientami.
  Karolina skonfigurowana pod Twoją firmę — na podstawie ankiety (usługi, ceny, godziny, najczęstsze pytania). Wypełnienie zajmuje kilka minut.
  Zapis każdej rozmowy — zaraz po rozmowie dostajesz w Telegramie przebieg rozmowy z numerem dzwoniącego (opcjonalnie także e-mailem), a o rezerwacjach i prośbach o oddzwonienie informujemy od razu.
- Po próbie wybierasz sam — abonament od 249 zł netto/mies. albo rezygnacja. Jeśli nie wybierzesz, Karolina wyłącza się automatycznie, a Twoje dane usuwamy po 30 dniach.
+ Po próbie wybierasz sam — abonament od 249 zł netto/mies. w planie rocznym (279 zł miesięcznie) albo rezygnacja. Jeśli nie wybierzesz, Karolina wyłącza się automatycznie, a Twoje dane usuwamy po 30 dniach.
  Nie spodoba się? Wyłączamy ją tego samego dnia — 0 zł, bez tłumaczenia się.
  Warunki: jedna próba na firmę. Konfiguracja za 0 zł (normalnie 599 zł netto) przysługuje pierwszym 10 firmom w zamian za krótką opinię po 30 dniach i zgodę na podanie nazwy firmy. Karolina zawsze przedstawia się jako asystent AI i informuje o przetwarzaniu danych (RODO).
  Rezygnujesz kiedy chcesz — bez kar, bez długich umów. Kod i konfiguracja zostają u Ciebie.
@@ -165,9 +167,9 @@ Nie — AI przejmuje powtarzalne czynności: odbieranie telefonów, odpowiadanie
 ### 7. Czy Karolina dzwoni z polskiego numeru?
 Tak. Karolina działa przez prawdziwy numer telefonu +48 — dedykowany tylko Twojej firmie. Co potrafi:
  🎙️ Odbiera połączenia głosem — rozmawia naturalnie, jak człowiek
- 📞 Dzwoni sama — oddzwania do klientów, potwierdza wizyty, podgrzewa leady
+ 📞 W standardzie nie dzwoni sama — połączenia wychodzące (np. przypomnienie o wizycie) to osobna usługa, wyceniana indywidualnie
  📩 Odbiera SMS — czyta i rozumie wiadomości tekstowe
- ✉️ Wysyła SMS — potwierdzenia, przypomnienia, odpowiedzi
+ ✉️ Wysyła SMS — potwierdzenie wizyty po rozmowie
  ❌ Komunikatory (WhatsApp, Messenger, Viber itp.) — nie są obsługiwane. Karolina działa wyłącznie przez telefon i SMS.
 
 ### 8. Jak długo trwa wdrożenie?
@@ -257,7 +259,7 @@ Ceny z cennika dotyczą rozliczenia rocznego (12 miesięcy) i są niższe. Przy 
  Plan roczny — zamrażasz cenę na 12 miesięcy.
 Dotyczy wszystkich naszych botów i usług (voicebot, chatbot, raporty, monitoring, SMM, reklama, Serwis). Cena w planie rocznym jest stała przez cały okres 12 miesięcy, nawet jeśli cennik wzrośnie; zmiany cennika dotyczą nowych umów i okresu po zakończeniu umowy rocznej. Konfiguracja bez opłaty (Regulamin, §7). Wolisz elastyczność? Rozliczenie miesięczne zostaje do wyboru, bez zobowiązań.
  Dwa boty lub więcej — rabat na abonament miesięczny.
-Jeśli zamawiasz dwa lub więcej botów (np. voicebot i chatbot), dostajesz rabat na abonament miesięczny. Przykład: chatbot AI kosztuje 159 zł netto/mies. zamiast 199 zł, gdy bierzesz go razem z dowolnym pakietem Voicebot AI, a jedna baza wiedzy zasila oba boty. Rabat obejmuje drugiego bota w zestawie: Chatbot AI i SMM 159 zł zamiast 199 zł, Raporty 119 zł zamiast 149 zł, Reklama od 199 zł zamiast 249 zł. W planie rocznym płacisz za 10 miesięcy zamiast 12: np. Karolina Lite + Chatbot AI to 382 zł netto/mies. zamiast 478 zł przy płatności miesięcznej osobno (ponad 1 150 zł oszczędności rocznie), a cena jest zamrożona na 12 miesięcy. Rabat przy innych zestawach ustalamy indywidualnie.
+Jeśli zamawiasz dwa lub więcej botów (np. voicebot i chatbot), dostajesz rabat na abonament miesięczny. Przykład: chatbot AI kosztuje 159 zł netto/mies. zamiast 199 zł, gdy bierzesz go razem z dowolnym pakietem Voicebot AI, a jedna baza wiedzy zasila oba boty. Rabat obejmuje drugiego bota w zestawie: Chatbot AI i SMM 159 zł zamiast 199 zł, Raporty 119 zł zamiast 149 zł, Reklama od 199 zł zamiast 249 zł. W planie rocznym jest taniej (Karolina Lite 249 zł zamiast 279 zł, dodatkowe boty w cenie 10 miesięcy za 12): np. Karolina Lite + Chatbot AI to 382 zł netto/mies. zamiast 478 zł przy płatności miesięcznej osobno (ponad 1 150 zł oszczędności rocznie), a cena jest zamrożona na 12 miesięcy. Rabat przy innych zestawach ustalamy indywidualnie.
  Konfiguracja 0 zł — za opinię.
 Dla pierwszych 10 firm pilotażowych opłata za konfigurację (normalnie 599 zł, Lite 299 zł) wynosi 0 zł w zamian za opinię po 30 dniach działania i zgodę na podanie nazwy firmy. Liczba miejsc jest ograniczona.
  Program poleceń.
