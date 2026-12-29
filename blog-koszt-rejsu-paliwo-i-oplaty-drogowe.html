@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jak policzyć koszt rejsu i sprawdzić rachunki za paliwo i drogi — KREATO.AI</title>
+<meta name="description" content="Poradnik dla małej firmy transportowej: skąd wziąć dane, jak złożyć koszt paliwa i opłat drogowych w jeden rejs i jakie pozycje w rachunkach sprawdzić.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Jak policzyć koszt rejsu i sprawdzić rachunki za paliwo i drogi — KREATO.AI">
+<meta property="og:description" content="Poradnik dla małej firmy transportowej: skąd wziąć dane, jak złożyć koszt paliwa i opłat drogowych w jeden rejs i jakie pozycje w rachunkach sprawdzić.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kreato.tech/blog-koszt-rejsu-paliwo-i-oplaty-drogowe.html">
+<link rel="canonical" href="https://kreato.tech/blog-koszt-rejsu-paliwo-i-oplaty-drogowe.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1f1040;--bg1:#251350;--bg2:#2b1858;--card:#34205f;--card-h:#3f2a73;--purple:#a78bfa;--blue:#3b82f6;--green:#10b981;--grad:linear-gradient(135deg,#6c43bf 0%,#6c43bf 100%);--grad-text:linear-gradient(135deg,#c4b5fd 0%,#a78bfa 100%);--grad-soft:linear-gradient(135deg,rgba(167,139,250,.16) 0%,rgba(108,67,191,.16) 100%);--text:#f5f3ff;--text2:#d9d0f2;--text3:#bfb2e6;--border:rgba(167,139,250,.22);--border-a:rgba(167,139,250,.45);--r:14px;--r-sm:8px;--font:'Lato',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--text);overflow-x:hidden}
+nav{position:sticky;top:0;z-index:100;background:rgba(31,16,64,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.nav-logo{font-size:20px;font-weight:900;background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-decoration:none}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a{color:var(--text2);text-decoration:none;font-size:14px;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--text)}
+.nav-cta{background:var(--grad);color:#fff!important;padding:9px 18px;border-radius:var(--r-sm);font-size:13px!important;font-weight:700!important}
+@media(max-width:768px){.nav-links{display:none}}
+.inner{max-width:1120px;margin:0 auto}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--grad-soft);border:1px solid var(--border-a);border-radius:100px;padding:6px 16px;font-size:12px;font-weight:700;color:var(--purple);letter-spacing:.05em;text-transform:uppercase;margin-bottom:20px}
+.badge-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,.5)}50%{box-shadow:0 0 0 6px rgba(16,185,129,0)}}
+.breadcrumb{font-size:12px;color:var(--text3);padding:12px 24px;max-width:1120px;margin:0 auto}
+.breadcrumb a{color:var(--text3);text-decoration:none}
+.breadcrumb a:hover{color:var(--text2)}
+.breadcrumb span{margin:0 6px}
+.blog-hero{padding:72px 24px 48px;text-align:center}
+.blog-hero h1{font-size:clamp(32px,5vw,52px);font-weight:900;line-height:1.15;letter-spacing:-.02em;margin-bottom:16px}
+.blog-hero p{font-size:17px;color:var(--text2);max-width:560px;margin:0 auto;line-height:1.6}
+.grad-text{background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;padding:48px 24px 80px;max-width:1120px;margin:0 auto}
+.post-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;transition:all .25s;text-decoration:none;color:var(--text);display:flex;flex-direction:column}
+.post-card:hover{border-color:var(--border-a);transform:translateY(-3px);box-shadow:0 12px 40px rgba(139,92,246,.1)}
+.post-img{height:160px;background:var(--grad-soft);display:flex;align-items:center;justify-content:center;font-size:48px}
+.post-body{padding:20px;flex:1;display:flex;flex-direction:column;gap:10px}
+.post-tag{display:inline-block;font-size:11px;font-weight:700;color:var(--purple);background:rgba(139,92,246,.08);padding:3px 10px;border-radius:100px;width:fit-content}
+.post-title{font-size:16px;font-weight:700;line-height:1.4}
+.post-excerpt{font-size:13px;color:var(--text2);line-height:1.6;flex:1}
+.post-meta{font-size:11px;color:var(--text3);margin-top:auto;padding-top:12px;border-top:1px solid var(--border)}
+.post-coming{opacity:.5;pointer-events:none}
+.coming-badge{display:inline-block;font-size:10px;font-weight:700;color:var(--text3);background:rgba(255,255,255,.04);padding:2px 8px;border-radius:100px;margin-left:8px;vertical-align:middle}
+footer{padding:32px 24px;text-align:center;border-top:1px solid var(--border);font-size:12px;color:var(--text3)}
+footer a{color:var(--text3);text-decoration:none;margin:0 10px}
+footer a:hover{color:var(--text2)}
+
+.art{max-width:760px;margin:0 auto;padding:40px 24px 24px}
+.art h1{font-size:clamp(28px,4.4vw,42px);font-weight:900;line-height:1.2;letter-spacing:-.02em;margin:10px 0 14px}
+.art .lead{font-size:18px;color:var(--text2);line-height:1.65;margin-bottom:10px}
+.art .meta{font-size:13px;color:var(--text3);margin-bottom:28px}
+.art h2{font-size:22px;font-weight:800;margin:34px 0 12px;line-height:1.3}
+.art p{font-size:16px;line-height:1.75;color:#cbd5e1;margin-bottom:14px}
+.art ul,.art ol{margin:0 0 16px 22px;color:#cbd5e1;font-size:16px;line-height:1.75}
+.art li{margin-bottom:6px}
+.art a{color:var(--purple)}
+.art table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:14px}
+.art th,.art td{border:1px solid var(--border);padding:9px 12px;text-align:left;color:#cbd5e1}
+.art th{background:var(--card);color:var(--text)}
+.note{background:var(--grad-soft);border:1px solid var(--border-a);border-radius:var(--r-sm);padding:14px 16px;font-size:14px;line-height:1.6;color:#cbd5e1;margin:18px 0}
+.cta{background:var(--card);border:1px solid var(--border-a);border-radius:var(--r);padding:24px;margin:36px 0 12px;text-align:center}
+.cta h3{font-size:19px;margin-bottom:8px}
+.cta p{margin-bottom:14px}
+.cta a.btn{display:inline-block;background:var(--grad);color:#fff;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:var(--r-sm)}
+.more{max-width:760px;margin:0 auto;padding:0 24px 60px;font-size:14px;color:var(--text2)}
+.art pre{background:#1a0d38;border:1px solid var(--border);border-radius:8px;padding:14px;overflow:auto;font-size:13px;line-height:1.5;color:#e9e3ff;margin:0 0 16px;white-space:pre-wrap}.art code{font-size:.92em;color:#e9e3ff}
+</style>
+<meta property="og:image" content="https://kreato.tech/og-kreato.jpg">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="KREATO.AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kreato.tech/og-kreato.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Jak policzyć koszt rejsu i sprawdzić rachunki za paliwo i drogi", "description": "Poradnik dla małej firmy transportowej: skąd wziąć dane, jak złożyć koszt paliwa i opłat drogowych w jeden rejs i jakie pozycje w rachunkach sprawdzić.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "pl", "mainEntityOfPage": "https://kreato.tech/blog-koszt-rejsu-paliwo-i-oplaty-drogowe.html", "author": {"@type": "Organization", "name": "KREATO.AI"}, "publisher": {"@type": "Organization", "name": "KREATO.AI", "url": "https://kreato.tech/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Jak policzyć paliwo na jeden rejs?", "acceptedAnswer": {"@type": "Answer", "text": "Najprościej zsumować tankowania z czasu rejsu. To przybliżenie: na krótkich trasach lepiej liczyć z przebiegu i średniego zużycia pojazdu."}}, {"@type": "Question", "name": "Czy można dodawać koszty w złotych i euro?", "acceptedAnswer": {"@type": "Answer", "text": "Nie bez przeliczenia. Trzymaj sumy osobno w każdej walucie albo przeliczaj po jednym, zapisanym kursie."}}, {"@type": "Question", "name": "Jak często sprawdzać rachunki?", "acceptedAnswer": {"@type": "Answer", "text": "Po każdym wyciągu od dostawcy, najlepiej zanim minie termin reklamacji zapisany w umowie."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KREATO.AI", "item": "https://kreato.tech/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kreato.tech/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Jak policzyć koszt rejsu i sprawdzić rachunki za paliwo i drogi", "item": "https://kreato.tech/blog-koszt-rejsu-paliwo-i-oplaty-drogowe.html"}]}</script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">KREATO.AI</a>
+    <ul class="nav-links">
+      <li><a href="index.html#services">Usługi</a></li>
+      <li><a href="dla-klinik.html">Kliniki</a></li>
+      <li><a href="dla-ecommerce.html">E-commerce</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="diagnosta.html">Diagnoza AI</a></li>
+    </ul>
+    <a href="diagnosta.html" class="nav-cta nav-links">Bezpłatna diagnoza →</a>
+  </div>
+</nav>
+<div class="breadcrumb"><a href="index.html">KREATO.AI</a><span>/</span><a href="blog.html">Blog</a><span>/</span>Poradnik</div>
+<article class="art">
+<span class="post-tag">Poradnik</span>
+<h1>Jak policzyć koszt rejsu i sprawdzić rachunki za paliwo i drogi</h1>
+<div class="meta">29 grudnia 2026 · 4 min czytania · KREATO.AI</div>
+<p class="lead"><strong>Krótka odpowiedź:</strong> do każdego rejsu przypisz tankowania i opłaty drogowe z jego dat, policz sumę osobno dla każdej waluty i wypisz pozycje, które nie pasują do trasy.</p>
+<h2>Skąd wziąć dane</h2>
+<ul>
+<li><strong>Tankowania:</strong> wyciąg z panelu karty paliwowej (data, pojazd, litry, kwota, przebieg).</li>
+<li><strong>Opłaty drogowe:</strong> zestawienie od operatora urządzenia i potwierdzenia winiet.</li>
+<li><strong>Rejsy:</strong> prosta tabela: pojazd, data wyjazdu, liczba dni, kraje.</li>
+<li><strong>GPS:</strong> przydaje się do sprawdzenia, czy pojazd był tam, gdzie pojawiła się opłata.</li>
+</ul>
+<h2>Jak złożyć to w jeden rejs</h2>
+<ol>
+<li>Weź rejs i jego daty.</li>
+<li>Dopisz wszystkie tankowania tego pojazdu z tego okresu.</li>
+<li>Dopisz wszystkie opłaty drogowe z tego okresu.</li>
+<li>Zsumuj osobno złote i euro.</li>
+<li>Jeśli brakuje jednego ze źródeł, oznacz rejs jako niepełny, zamiast liczyć go jako tani.</li>
+</ol>
+<h2>Co sprawdzić w rachunkach</h2>
+<table>
+<tr><th>Pozycja</th><th>O co zapytać</th></tr>
+<tr><td>Dwie takie same opłaty w ciągu doby</td><td>Czy to dwa przejazdy, czy podwójne obciążenie?</td></tr>
+<tr><td>Kraj, którego nie ma w trasie</td><td>Czy trasa się zmieniła, czy to inny pojazd?</td></tr>
+<tr><td>Więcej litrów niż mieści zbiornik</td><td>Czy karta została użyta do innego pojazdu?</td></tr>
+<tr><td>Tankowanie daleko od pozycji z GPS</td><td>Czy zgadza się numer karty i czas?</td></tr>
+<tr><td>Dwa tankowania w krótkim czasie</td><td>Czy drugie ma uzasadnienie?</td></tr>
+</table>
+<p>Każda taka pozycja to pytanie, nie dowód nadużycia. Często okazuje się błędem w danych.</p>
+<h2>Winiety i opłaty za kilometr to nie to samo</h2>
+<p>Łotwa i Estonia pobierają od ciężarówek opłatę czasową, którą trzeba załatwić z wyprzedzeniem. W Polsce czy w Niemczech opłata zależy od przejechanych kilometrów i liczy ją urządzenie lub aplikacja. Przy pierwszym rodzaju ważne jest przypomnienie, przy drugim kontrola zestawień. Aktualne stawki i zasady sprawdzaj u operatorów w danym kraju.</p>
+<h2>Arkusz czy narzędzie?</h2>
+<p>Przy kilku rejsach w miesiącu wystarczy arkusz. Gdy rejsów jest więcej, ręczne dopasowywanie zaczyna zajmować godziny. Robimy do tego <a href="asystent-floty-telegram.html">asystenta floty w Telegramie</a>. To wersja pokazowa i szukamy firmy do pilotażu.</p>
+<p><em>Przykład z wersji pokazowej. Wszystkie dane są zmyślone.</em></p>
+<pre>DEMO-002 → Ryga
+• paliwo: 786,24 EUR (562 l)
+• drogi: 78,00 EUR
+• razem: 864,24 EUR
+• nie zgadza się: DE 58,00 EUR – kraju nie ma w trasie rejsu</pre>
+<h2>Najczęstsze pytania</h2>
+<h2 style="font-size:17px">Jak policzyć paliwo na jeden rejs?</h2><p>Najprościej zsumować tankowania z czasu rejsu. To przybliżenie: na krótkich trasach lepiej liczyć z przebiegu i średniego zużycia pojazdu.</p>
+<h2 style="font-size:17px">Czy można dodawać koszty w złotych i euro?</h2><p>Nie bez przeliczenia. Trzymaj sumy osobno w każdej walucie albo przeliczaj po jednym, zapisanym kursie.</p>
+<h2 style="font-size:17px">Jak często sprawdzać rachunki?</h2><p>Po każdym wyciągu od dostawcy, najlepiej zanim minie termin reklamacji zapisany w umowie.</p>
+<p style="margin-top:18px"><strong>Powiązane na stronie:</strong> <a href="asystent-floty-telegram.html">Asystent floty: pilotaż</a> · <a href="jak-dzialaja-boty.html">Jak działają boty</a> · <a href="blog.html">Wszystkie artykuły</a></p>
+<div class="cta"><h3>Masz pytanie do tego tematu?</h3><p>Napisz na biuro@kreato.tech. Odpiszemy e-mailem.</p><a class="btn" href="mailto:biuro@kreato.tech?subject=Pytanie z bloga: koszt rejsu">biuro@kreato.tech</a></div>
+</article>
+<footer>
+  <div>
+    &copy; 2026 KREATO.AI ·
+    <a href="index.html">Strona główna</a> ·
+    <a href="dla-klinik.html">Dla klinik</a> ·
+    <a href="dla-ecommerce.html">E-commerce</a> ·
+    <a href="blog.html">Blog</a> ·
+    <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+  </div>
+  <div style="margin-top:8px">ul. Prądzyńskiego 23, 63-000 Środa Wielkopolska · <a href="mailto:biuro@kreato.tech">biuro@kreato.tech</a> · <a href="https://www.facebook.com/profile.php?id=1200840176454986" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/kreato_ai_tech/" target="_blank" rel="noopener">Instagram</a></div>
+</footer>
+</body>
+</html>

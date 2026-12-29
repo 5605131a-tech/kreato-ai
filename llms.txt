@@ -93,8 +93,10 @@ Monthly billing (no annual contract), PLN net per month: Lite 279, Starter 379, 
 - https://kreato.tech/blog-grudzien-w-malej-firmie-nie-strac-telefonow-i-zamowien.html — Listopad i grudzień w małej firmie: jak nie stracić telefonów i zapytań w gorącym okresie
 - https://kreato.tech/blog-jak-sprawdzic-czy-bot-nie-wymysla.html — Jak sprawdzić, czy bot nie wymyśla: lista dla właściciela
 - https://kreato.tech/blog-12-pytan-do-dostawcy-botow.html — 12 pytań do dostawcy botów, zanim cokolwiek kupisz
+- https://kreato.tech/blog-koszt-rejsu-paliwo-i-oplaty-drogowe.html — Jak policzyć koszt rejsu i sprawdzić rachunki za paliwo i drogi
 
 ## Pages
+- https://kreato.tech/asystent-floty-telegram.html — Fleet assistant for road carriers (early pilot, demo data): fuel and road tolls per trip, bill items to check, answers in Telegram. No GPS or fuel-card integration yet; it does not buy vignettes. Pilot on the company's own files: 390 PLN net, one-off
 - https://kreato.tech/ — Main page
 - https://kreato.tech/serwis.html — KREATO Serwis (field service)
 - https://kreato.tech/bot-dla-sklepu.html — Shop Bot: order status and returns chatbot for online stores (WooCommerce pilot), Start 299 / Pro 399 PLN net per month
